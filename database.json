@@ -1,0 +1,30 @@
+[
+  {
+    "name": "تيشيرت أسود مطبوع",
+    "price": 250,
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=1974&auto=format&fit=crop",
+    "description": "تيشيرت عصري مصنوع من القطن المصري الخالص بنسبة 100%، يوفر راحة فائقة وملمسًا ناعمًا. مثالي للإطلالات اليومية الكاجوال.",
+    "sizes": "S,M,L,XL"
+  },
+  {
+    "name": "بنطلون جينز أزرق",
+    "price": 450,
+    "image": "https://images.unsplash.com/photo-1604176354204-9268737828e4?q=80&w=2070&auto=format&fit=crop",
+    "description": "بنطلون جينز بقصة مستقيمة (Straight Fit) مصنوع من خامة الدنيم عالية الجودة، يوفر لك مظهرًا جذابًا وراحة طوال اليوم.",
+    "sizes": "30,32,34,36"
+  },
+  {
+    "name": "هودي رمادي سادة",
+    "price": 500,
+    "image": "https://images.unsplash.com/photo-1616190417723-53b019318357?q=80&w=1974&auto=format&fit=crop",
+    "description": "هودي دافئ وأنيق، مبطن من الداخل لمزيد من الدفء في الأيام الباردة. تصميم بسيط يناسب كل الأوقات.",
+    "sizes": "M,L,XL,XXL"
+  },
+  {
+    "name": "حذاء رياضي",
+    "price": 650,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=2070&auto=format&fit=crop",
+    "description": "حذاء رياضي خفيف الوزن ومريح، مصمم بنعل مرن لامتصاص الصدمات وتوفير أقصى درجات الراحة أثناء الحركة.",
+    "sizes": "41,42,43,44,45"
+  }
+]
